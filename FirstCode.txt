@@ -1,1 +1,3 @@
 Hello world!!! !!
+take input fro user
+add the values
