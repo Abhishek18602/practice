@@ -1,2 +1,0 @@
-user name=abi
-password=342
