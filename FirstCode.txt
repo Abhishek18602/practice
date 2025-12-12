@@ -3,3 +3,4 @@ take input fro user
 add the values
 
 submit to the db
+creating avthar to user
