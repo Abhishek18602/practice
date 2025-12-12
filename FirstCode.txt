@@ -1,3 +1,5 @@
 Hello world!!! !!
 take input fro user
 add the values
+
+submit to the db
